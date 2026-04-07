@@ -1,0 +1,22 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, sans-serif; background: #071224; color: #eef4ff;
+}
+.wrap { max-width: 840px; margin: 0 auto; padding: 20px; }
+h1 { margin-bottom: 8px; }
+.muted { color: #aab7d4; }
+.card {
+  background: #0f1d35; border: 1px solid #223251; border-radius: 18px; padding: 16px; margin: 14px 0;
+}
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.label { color: #8da2c9; margin-bottom: 10px; }
+button {
+  width: 100%; margin-top: 12px; border: 0; border-radius: 14px; padding: 14px 16px;
+  background: #0b8f7b; color: white; font-size: 18px; font-weight: 700;
+}
+input[type=file] { width: 100%; font-size: 16px; }
+img { width: 100%; border-radius: 14px; }
+pre { white-space: pre-wrap; word-break: break-word; color: #dce7ff; }
+.status { margin: 12px 0 24px; color: #ffd37f; }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }

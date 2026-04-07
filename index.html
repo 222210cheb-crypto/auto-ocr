@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto OCR</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Распознавание авто и СТС</h1>
+    <p class="muted">Загрузи фото машины, VIN-таблички или СТС. Сервер попытается определить номер, VIN, ФИО и марку.</p>
+
+    <form id="form" class="card">
+      <input id="image" name="image" type="file" accept="image/*" capture="environment" required>
+      <button id="submitBtn" type="submit">Распознать</button>
+    </form>
+
+    <div class="card preview-card">
+      <img id="preview" alt="Предпросмотр" hidden>
+    </div>
+
+    <section class="grid">
+      <div class="card"><div class="label">Госномер</div><div id="plate">—</div></div>
+      <div class="card"><div class="label">VIN</div><div id="vin">—</div></div>
+      <div class="card"><div class="label">ФИО</div><div id="fio">—</div></div>
+      <div class="card"><div class="label">Марка</div><div id="brand">—</div></div>
+    </section>
+
+    <details class="card">
+      <summary>Показать распознанный текст</summary>
+      <pre id="raw">—</pre>
+    </details>
+
+    <div id="status" class="status"></div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
